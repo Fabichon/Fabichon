@@ -13,15 +13,20 @@ Passionné par l'intersection entre les mathématiques complexes (EDP, Optimisat
 
 ### 🔭 Projets en vedette
 
+#### 📈 [Deep Pricing : options asiatiques](https://github.com/Fabichon/deep-pricing-asian-options)
+*Un réseau de neurones qui price des options asiatiques et leurs Greeks, comparé à précision égale à un Monte Carlo GPU et à une approximation analytique.*
+* **Stack:** PyTorch, NumPy, Scikit-Learn, pytest.
+* **Focus:** Differential Learning, Monte Carlo avec variable de contrôle, Greeks par autodifférentiation, non-arbitrage.
+
+#### 🧮 [Deep Pricing : Black-Scholes](https://github.com/Fabichon/deep-pricing-black-scholes)
+*Approximation de la formule de Black-Scholes par un réseau de neurones, premier volet du projet sur les options asiatiques.*
+* **Stack:** PyTorch, SciPy, Scikit-Learn.
+* **Focus:** Greeks par autodifférentiation, bornes de non-arbitrage, benchmark CPU / GPU.
+
 #### 🧠 [Fine-Tuning LLM & NLP](https://github.com/Fabichon/Portfolio-IA/blob/main/FineTunning.ipynb)
-*Implémentation d'un pipeline NLP et fine-tuning de GPT-2 pour la génération de documentation technique.*
+*Fine-tuning de DistilGPT-2 sur un corpus aérospatial construit à partir de Wikipédia.*
 * **Stack:** PyTorch, Hugging Face Transformers.
 * **Focus:** Domain Adaptation, Tokenization, Loss Monitoring.
-
-#### 📱 [Algorithme de Pricing Smartphone](https://github.com/Fabichon/Projet-S4-mobile/blob/main/projet.ipynb)
-*Modèle de régression pour la prédiction de prix basé sur les spécifications techniques.*
-* **Stack:** Pandas, Scikit-Learn (Random Forest).
-* **Focus:** Data Cleaning, Feature Importance Analysis.
 
 ---
 [LinkedIn](https://www.linkedin.com/in/frank-danielou/) | [Email](mailto:frankdanielou@gmail.com)
