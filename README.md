@@ -13,6 +13,11 @@ Passionné par l'intersection entre les mathématiques complexes (EDP, Optimisat
 
 ### 🔭 Projets en vedette
 
+#### 🌪️ [Deep Pricing : options asiatiques sous Heston](https://github.com/Fabichon/deep-pricing-heston)
+*Un réseau de neurones qui price des options asiatiques sous volatilité stochastique avec leurs 8 sensibilités, comparé à un Monte Carlo GPU de même précision et à une borne par Fourier.*
+* **Stack:** PyTorch, NumPy, pytest.
+* **Focus:** Differential Machine Learning, schéma QE d'Andersen, pricing par Fourier, étude à budget de calcul égal.
+
 #### 📈 [Deep Pricing : options asiatiques](https://github.com/Fabichon/deep-pricing-asian-options)
 *Un réseau de neurones qui price des options asiatiques et leurs Greeks, comparé à précision égale à un Monte Carlo GPU et à une approximation analytique.*
 * **Stack:** PyTorch, NumPy, Scikit-Learn, pytest.
