@@ -13,12 +13,12 @@ Passionné par l'intersection entre les mathématiques complexes (EDP, Optimisat
 
 ### 🔭 Projets en vedette
 
-#### 🧠 [Fine-Tuning LLM & NLP](Lien_Vers_Ton_Repo)
+#### 🧠 [Fine-Tuning LLM & NLP](https://github.com/Fabichon/Portfolio-IA/blob/main/FineTunning.ipynb)
 *Implémentation d'un pipeline NLP et fine-tuning de GPT-2 pour la génération de documentation technique.*
 * **Stack:** PyTorch, Hugging Face Transformers.
 * **Focus:** Domain Adaptation, Tokenization, Loss Monitoring.
 
-#### 📱 [Algorithme de Pricing Smartphone](Lien_Vers_Ton_Repo)
+#### 📱 [Algorithme de Pricing Smartphone](https://github.com/Fabichon/Projet-S4-mobile/blob/main/projet.ipynb)
 *Modèle de régression pour la prédiction de prix basé sur les spécifications techniques.*
 * **Stack:** Pandas, Scikit-Learn (Random Forest).
 * **Focus:** Data Cleaning, Feature Importance Analysis.
